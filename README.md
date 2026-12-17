@@ -1,14 +1,28 @@
-# jverse-15
+# JVerse · часть 15
 
-Хранилище аудиофайлов проекта **[JVerse](https://github.com/ItIsJameSSS/jverse)** — независимой базы замен
-для Яндекс Музыки (возвращает оригинальные версии зацензуренных треков).
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/assets/logo.png" width="72" alt="JVerse">
+</p>
 
-Файлы здесь — аудио, имя каждого файла равно числовому ID трека из списка `list_v2.json`.
+Хранилище аудиофайлов для приложения **JVerse** — независимой базы замен треков для Яндекс Музыки.
 
-## Подробнее
+| | |
+|---|---|
+| 📦 Треков | **157** |
+| 🗂 Основной репозиторий | [ItIsJameSSS/jverse](https://github.com/ItIsJameSSS/jverse) |
+| 🎧 Формат | mp3, имя файла = ID трека |
 
-- Основной репозиторий и список замен: [jverse](https://github.com/ItIsJameSSS/jverse)
-- Сайт: [itisjamesss.github.io/jverse-site](https://itisjamesss.github.io/jverse-site/)
-- Установка: [INSTALL.md](https://github.com/ItIsJameSSS/jverse/blob/main/INSTALL.md)
+## Как используется
 
-Права на музыку принадлежат правообладателям. Проект создан в образовательных целях.
+Ссылки на файлы формируются автоматически в
+[`list_v2.json`](https://github.com/ItIsJameSSS/jverse/blob/main/list_v2.json):
+
+```text
+https://raw.githubusercontent.com/ItIsJameSSS/jverse-15/refs/heads/main/tracks/<id>
+```
+
+> ⚠️ Не переименовывайте и не удаляйте файлы вручную — приложение обращается к ним по ID.
+
+---
+
+<p align="center"><i>JVerse · часть 15 из 31</i></p>
